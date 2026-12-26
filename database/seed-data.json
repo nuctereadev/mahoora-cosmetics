@@ -1,0 +1,310 @@
+{
+ "hero_image": "hero.jpg",
+ "categories": [
+  {
+   "title": "لوازم آرایشی",
+   "subtitle": "رژلب، ریمل، پنکک",
+   "image": "cat-1.jpg",
+   "filter": "makeup"
+  },
+  {
+   "title": "مراقبت پوست",
+   "subtitle": "کرم، تونر، ماسک",
+   "image": "cat-2.jpg",
+   "filter": "care"
+  },
+  {
+   "title": "مراقبت مو",
+   "subtitle": "شامپو، ماسک، روغن",
+   "image": "cat-3.jpg",
+   "filter": "care"
+  },
+  {
+   "title": "ضدآفتاب کره‌ای",
+   "subtitle": "رنگی، بی‌رنگ، فلوئید",
+   "image": "cat-4.jpg",
+   "filter": "care"
+  },
+  {
+   "title": "عطر و ادکلن",
+   "subtitle": "زنانه، مردانه، اسپلش",
+   "image": "cat-5.jpg",
+   "filter": "makeup"
+  },
+  {
+   "title": "لوازم شخصی",
+   "subtitle": "سشوار، برس، اتو مو",
+   "image": "cat-6.jpg",
+   "filter": "care"
+  }
+ ],
+ "products": [
+  {
+   "name": "رژگونه پودری کاریا مدل Blusher Powder",
+   "brand": "کاریا",
+   "image": "p-01.jpg",
+   "rating": "۴٫۷",
+   "reviews": 281,
+   "price": 385000,
+   "old_price": 450000,
+   "discount": 14,
+   "filter": "makeup",
+   "has_shades": true,
+   "collections": [
+    "best"
+   ]
+  },
+  {
+   "name": "سرم روغن آرگان صورت لوینتال ۳۰ میل",
+   "brand": "لوینتال",
+   "image": "p-02.jpg",
+   "rating": "۴٫۸",
+   "reviews": 94,
+   "price": 620000,
+   "old_price": null,
+   "discount": null,
+   "filter": "skin",
+   "has_shades": false,
+   "collections": [
+    "best"
+   ]
+  },
+  {
+   "name": "کرم‌پودر مایع کاریا با پوشش متوسط",
+   "brand": "کاریا",
+   "image": "p-03.jpg",
+   "rating": "۴٫۵",
+   "reviews": 210,
+   "price": 490000,
+   "old_price": 560000,
+   "discount": 12,
+   "filter": "makeup",
+   "has_shades": true,
+   "collections": [
+    "best",
+    "discount"
+   ]
+  },
+  {
+   "name": "رژلب جامد کاریا رنگ قرمز کلاسیک",
+   "brand": "کاریا",
+   "image": "p-04.jpg",
+   "rating": "۴٫۶",
+   "reviews": 176,
+   "price": 298000,
+   "old_price": null,
+   "discount": null,
+   "filter": "makeup",
+   "has_shades": true,
+   "collections": [
+    "best"
+   ]
+  },
+  {
+   "name": "فوم شست‌وشوی صورت ویتالیر Active مناسب پوست چرب",
+   "brand": "ویتالیر",
+   "image": "p-05.jpg",
+   "rating": "۴٫۷",
+   "reviews": 305,
+   "price": 285000,
+   "old_price": 320000,
+   "discount": 11,
+   "filter": "skin",
+   "has_shades": false,
+   "collections": [
+    "best"
+   ]
+  },
+  {
+   "name": "پودر برنزه‌کننده صورت نوت",
+   "brand": "نوت",
+   "image": "p-06.jpg",
+   "rating": "۴٫۶",
+   "reviews": 84,
+   "price": 420000,
+   "old_price": 560000,
+   "discount": 25,
+   "filter": "makeup",
+   "has_shades": false,
+   "collections": [
+    "discount"
+   ]
+  },
+  {
+   "name": "پنکک فشرده دوکاره کاریا با پد آرایشی",
+   "brand": "کاریا",
+   "image": "p-07.jpg",
+   "rating": "۴٫۵",
+   "reviews": 133,
+   "price": 368000,
+   "old_price": 460000,
+   "discount": 20,
+   "filter": "makeup",
+   "has_shades": true,
+   "collections": [
+    "discount"
+   ]
+  },
+  {
+   "name": "مداد لب کاریا رنگ نود",
+   "brand": "کاریا",
+   "image": "p-08.jpg",
+   "rating": "۴٫۴",
+   "reviews": 67,
+   "price": 175000,
+   "old_price": 205000,
+   "discount": 15,
+   "filter": "makeup",
+   "has_shades": true,
+   "collections": [
+    "discount"
+   ]
+  },
+  {
+   "name": "ریمل حجم‌دهنده و بلندکننده سریتا",
+   "brand": "سریتا",
+   "image": "p-10.jpg",
+   "rating": "۴٫۶",
+   "reviews": 18,
+   "price": 355000,
+   "old_price": null,
+   "discount": null,
+   "filter": "makeup",
+   "has_shades": false,
+   "collections": [
+    "new"
+   ]
+  },
+  {
+   "name": "لیپ‌گلاس مایع براق کاریا رنگ شرابی",
+   "brand": "کاریا",
+   "image": "p-11.jpg",
+   "rating": "۴٫۵",
+   "reviews": 11,
+   "price": 245000,
+   "old_price": null,
+   "discount": null,
+   "filter": "makeup",
+   "has_shades": true,
+   "collections": [
+    "new"
+   ]
+  },
+  {
+   "name": "کرم ضدآفتاب رنگی لوینتال SPF50",
+   "brand": "لوینتال",
+   "image": "p-12.jpg",
+   "rating": "۴٫۸",
+   "reviews": 24,
+   "price": 440000,
+   "old_price": null,
+   "discount": null,
+   "filter": "skin",
+   "has_shades": false,
+   "collections": [
+    "new"
+   ]
+  },
+  {
+   "name": "موس حالت‌دهنده موهای فر بیول Curls",
+   "brand": "بیول",
+   "image": "p-13.jpg",
+   "rating": "۴٫۳",
+   "reviews": 9,
+   "price": 310000,
+   "old_price": null,
+   "discount": null,
+   "filter": "hair",
+   "has_shades": false,
+   "collections": [
+    "new"
+   ]
+  },
+  {
+   "name": "اسپری حالت‌دهنده مو بیول با ماندگاری بالا",
+   "brand": "بیول",
+   "image": "p-14.jpg",
+   "rating": "۴٫۴",
+   "reviews": 7,
+   "price": 295000,
+   "old_price": null,
+   "discount": null,
+   "filter": "hair",
+   "has_shades": false,
+   "collections": [
+    "new"
+   ]
+  }
+ ],
+ "brands": [
+  {
+   "name": "BIO'L",
+   "subtitle": ""
+  },
+  {
+   "name": "PROMAX",
+   "subtitle": ""
+  },
+  {
+   "name": "Belladona",
+   "subtitle": ""
+  },
+  {
+   "name": "Vitalayer",
+   "subtitle": ""
+  },
+  {
+   "name": "WITHYOU",
+   "subtitle": ""
+  },
+  {
+   "name": "EIN",
+   "subtitle": ""
+  },
+  {
+   "name": "HYDRO",
+   "subtitle": "DERM"
+  },
+  {
+   "name": "Genos",
+   "subtitle": "BIOTIC"
+  },
+  {
+   "name": "COMEON",
+   "subtitle": "GENEVA"
+  },
+  {
+   "name": "Vitaplex",
+   "subtitle": "HAIR CARE"
+  }
+ ],
+ "articles": [
+  {
+   "title": "راز موهای نرم و براق در زمستان",
+   "excerpt": "هوای سرد و گرمای داخل خانه رطوبت مو را می‌گیرد؛ با چند قدم ساده و محصولات مناسب، موهایت را نرم و براق نگه دار.",
+   "category": "مراقبت مو",
+   "image": "mag-1.jpg",
+   "read_minutes": 6,
+   "date": "۱۸ آذر ۱۴۰۵",
+   "is_featured": true
+  },
+  {
+   "title": "رنگ‌های ترند لاک برای زمستان",
+   "excerpt": "از شرابی و سبز تیره تا نود کرمی؛ رنگ‌هایی که با حال‌وهوای زمستان هماهنگ‌اند.",
+   "category": "ناخن",
+   "image": "mag-2.jpg",
+   "read_minutes": 4,
+   "date": "۱۲ آذر ۱۴۰۵",
+   "is_featured": false
+  },
+  {
+   "title": "مراقبت از دست و ناخن در روزهای سرد",
+   "excerpt": "کرم دست، روغن کوتیکول و چند عادت ساده برای دست‌هایی نرم و ناخن‌های سالم.",
+   "category": "مراقبت دست",
+   "image": "mag-3.jpg",
+   "read_minutes": 5,
+   "date": "۵ آذر ۱۴۰۵",
+   "is_featured": false
+  }
+ ]
+}
