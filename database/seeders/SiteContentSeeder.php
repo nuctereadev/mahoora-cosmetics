@@ -18,6 +18,10 @@ class SiteContentSeeder extends Seeder
 
         $this->settings();
 
+        if (Category::query()->exists() || Product::query()->exists()) {
+            return;
+        }
+
         $categories = [];
         foreach ($data['categories'] as $i => $row) {
             $categories[$row['filter']][] = Category::create([
@@ -125,7 +129,7 @@ class SiteContentSeeder extends Seeder
         ];
 
         foreach ($settings as $key => $value) {
-            Setting::create(['key' => $key, 'value' => $value]);
+            Setting::updateOrCreate(['key' => $key], ['value' => $value]);
         }
     }
 }

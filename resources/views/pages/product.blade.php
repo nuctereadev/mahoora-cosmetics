@@ -17,7 +17,7 @@
 
     <div class="pd">
       <div class="pd-img">
-        <img src="{{ asset('images/'.$product->image) }}" alt="{{ $product->name }}">
+        <img src="{{ asset('images/'.($product->image ?: 'p-01.jpg')) }}" alt="{{ $product->name }}">
       </div>
       <div class="pd-info">
         <div class="brand-line">
