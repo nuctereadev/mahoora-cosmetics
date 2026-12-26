@@ -1,5 +1,9 @@
 # MAHOORA — فروشگاه اینترنتی آرایشی و مراقبتی ماهورا
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-mahooracosmetics.dequa.ir-d81b60?style=for-the-badge)](https://mahooracosmetics.dequa.ir/)
+
+**پیش‌نمایش زنده (Live Demo):** [https://mahooracosmetics.dequa.ir/](https://mahooracosmetics.dequa.ir/)
+
 یک فروشگاه اینترنتی کامل و داینامیک (راست‌به‌چپ فارسی) برای محصولات آرایشی، مراقبت پوست و مراقبت مو، پیاده‌سازی‌شده با **Laravel 13** و **SQLite** همراه با پنل مدیریت اختصاصی.
 
 ## امکانات
@@ -72,7 +76,7 @@ php artisan test
 - `APP_ENV`: `production`
 - `APP_DEBUG`: `false`
 - `APP_LOCALE`: `fa`
-- `APP_URL`: `https://your-project.vercel.app`
+- `APP_URL`: `https://mahooracosmetics.dequa.ir`
 - `APP_KEY`: خروجی `php artisan key:generate --show`
 - `ADMIN_EMAIL`: `admin@mahoora.ir`
 - `ADMIN_PASSWORD`: یک رمز عبور قوی حداقل ۱۲ کاراکتری
