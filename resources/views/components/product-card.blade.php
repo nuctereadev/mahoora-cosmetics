@@ -4,7 +4,7 @@
   @if ($new)
     <span class="new-badge">✦ جدید</span>
   @endif
-  <button class="heart" aria-label="افزودن به علاقه‌مندی‌ها">♡</button>
+  <button class="heart" data-id="{{ $product->id }}" aria-label="افزودن {{ $product->name }} به علاقه‌مندی‌ها">♡</button>
   <a class="ph" href="{{ route('product', $product) }}"><img loading="lazy" src="{{ asset('images/'.($product->image ?: 'p-01.jpg')) }}" alt="{{ $product->name }}"></a>
   <div class="brand-row"><span class="brand">{{ $product->brand?->name }}</span><span class="rate">☆ {{ $product->rating }} <small>({{ fa_num($product->reviews) }})</small></span></div>
   <h3><a href="{{ route('product', $product) }}">{{ $product->name }}</a></h3>

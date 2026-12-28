@@ -20,6 +20,13 @@
 
   <section class="page-sec"><div class="wrap">
     @if ($products->count())
+      @php($sort = request('sort', 'default'))
+      <div class="sort-bar">
+        <span>مرتب‌سازی:</span>
+        @foreach (['default' => 'پیشنهاد ماهورا', 'new' => 'جدیدترین', 'cheap' => 'ارزان‌ترین', 'expensive' => 'گران‌ترین', 'popular' => 'محبوب‌ترین'] as $key => $label)
+          <a class="sort-chip {{ $sort === $key ? 'on' : '' }}" href="{{ request()->fullUrlWithQuery(['sort' => $key === 'default' ? null : $key]) }}">{{ $label }}</a>
+        @endforeach
+      </div>
       <div class="prod-grid listing">
         @foreach ($products as $product)
           <x-product-card :product="$product" :new="$product->is_new" />

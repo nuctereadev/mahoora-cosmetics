@@ -32,9 +32,9 @@ class ShopController extends Controller
         ]);
     }
 
-    public function category(Category $category)
+    public function category(Request $request, Category $category)
     {
-        $products = Product::active()->where('category_id', $category->id)->get();
+        $products = $this->sorted(Product::active()->where('category_id', $category->id), $request)->get();
 
         return view('pages.listing', [
             'title' => $category->name,
@@ -44,9 +44,9 @@ class ShopController extends Controller
         ]);
     }
 
-    public function brand(Brand $brand)
+    public function brand(Request $request, Brand $brand)
     {
-        $products = Product::active()->where('brand_id', $brand->id)->get();
+        $products = $this->sorted(Product::active()->where('brand_id', $brand->id), $request)->get();
 
         return view('pages.listing', [
             'title' => 'محصولات برند '.$brand->name,
@@ -67,8 +67,9 @@ class ShopController extends Controller
                         ->orWhereHas('brand', fn ($b) => $b->where('name', 'like', '%'.$query.'%'))
                         ->orWhereHas('category', fn ($c) => $c->where('name', 'like', '%'.$query.'%'));
                 });
-            })
-            ->get();
+            });
+
+        $products = $this->sorted($products, $request)->get();
 
         return view('pages.listing', [
             'title' => $query === '' ? 'همه‌ی محصولات' : 'جست‌وجو برای «'.$query.'»',
@@ -77,6 +78,17 @@ class ShopController extends Controller
             'query' => $query,
             'crumbs' => [['label' => 'خانه', 'url' => route('home')], ['label' => 'جست‌وجو']],
         ]);
+    }
+
+    private function sorted($query, Request $request)
+    {
+        return match ((string) $request->query('sort')) {
+            'cheap' => $query->orderBy('price'),
+            'expensive' => $query->orderByDesc('price'),
+            'new' => $query->orderByDesc('id'),
+            'popular' => $query->orderByDesc('reviews'),
+            default => $query,
+        };
     }
 
     public function product(Product $product)

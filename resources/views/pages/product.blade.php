@@ -43,9 +43,20 @@
         </div>
 
         <div class="pd-actions">
-          <button class="btn-pink add-btn" data-name="{{ $product->name }}" data-url="{{ route('cart.add', $product) }}" @disabled($product->stock < 1)>افزودن به سبد خرید</button>
+          <div class="qty-pick">
+            <button type="button" class="qstep" data-step="-1" aria-label="کاهش تعداد">−</button>
+            <input id="pdQty" type="number" name="qty" value="1" min="1" max="{{ max(1, min(20, $product->stock)) }}" aria-label="تعداد">
+            <button type="button" class="qstep" data-step="1" aria-label="افزایش تعداد">+</button>
+          </div>
+          <button class="btn-pink add-btn" data-name="{{ $product->name }}" data-qty="pdQty" data-url="{{ route('cart.add', $product) }}" @disabled($product->stock < 1)>افزودن به سبد خرید</button>
+          <button type="button" class="pd-fav heart" data-id="{{ $product->id }}" aria-label="افزودن به علاقه‌مندی‌ها" title="افزودن به علاقه‌مندی‌ها">♡</button>
           <a class="btn-ghost" href="{{ $product->category ? route('category', $product->category) : route('home') }}">دیدن محصولات مشابه</a>
         </div>
+        <ul class="trust-row">
+          <li><b>✓</b><span>ضمانت اصالت کالا</span></li>
+          <li><b>▶</b><span>ارسال سریع به سراسر کشور</span></li>
+          <li><b>↺</b><span>۷ روز ضمانت بازگشت</span></li>
+        </ul>
         <div class="pd-note">{{ setting('free_shipping_note') }} · ضمانت اصالت همه کالاها</div>
       </div>
     </div>
